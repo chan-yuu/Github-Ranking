@@ -5,33 +5,33 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [ros2](https://github.com/ros2/ros2) | 6471 | 993 | None | 135 | The Robot Operating System, is a meta operating system for robots. | 2026-12-11T12:35:51Z |
+| 1 | [ros2](https://github.com/ros2/ros2) | 6474 | 994 | None | 135 | The Robot Operating System, is a meta operating system for robots. | 2026-12-11T19:43:19Z |
 | 2 | [robotics_essentials_ros2](https://github.com/henki-robotics/robotics_essentials_ros2) | 2736 | 305 | C++ | 1 | Learn the basics of robotics through hands-on experience using ROS 2 and Gazebo simulation. | 2025-11-25T22:56:19Z |
-| 3 | [simulator](https://github.com/lgsvl/simulator) | 2469 | 785 | C# | 614 | A ROS/ROS2 Multi-robot Simulator for Autonomous Vehicles | 2023-04-04T21:17:55Z |
-| 4 | [ros2_rust](https://github.com/ros2-rust/ros2_rust) | 1566 | 230 | Rust | 73 | Rust bindings for ROS 2  | 2026-12-10T14:23:47Z |
+| 3 | [simulator](https://github.com/lgsvl/simulator) | 2467 | 785 | C# | 614 | A ROS/ROS2 Multi-robot Simulator for Autonomous Vehicles | 2023-04-04T21:17:55Z |
+| 4 | [ros2_rust](https://github.com/ros2-rust/ros2_rust) | 1566 | 230 | Rust | 73 | Rust bindings for ROS 2  | 2026-12-11T14:59:55Z |
 | 5 | [d2l-ros2](https://github.com/fishros/d2l-ros2) | 1205 | 145 | None | 13 | 动手学ROS2课程配套教程，欢迎关注公众号《鱼香ROS》 | 2024-12-25T05:53:51Z |
 | 6 | [ros2_cookbook](https://github.com/mikeferguson/ros2_cookbook) | 1153 | 106 | Shell | 1 | Code snippets for ROS2 | 2026-08-06T19:55:24Z |
-| 7 | [ros2_documentation](https://github.com/ros2/ros2_documentation) | 1092 | 1365 | Python | 114 | ROS 2 docs repository | 2026-12-10T22:45:52Z |
+| 7 | [ros2_documentation](https://github.com/ros2/ros2_documentation) | 1092 | 1368 | Python | 114 | ROS 2 docs repository | 2026-12-11T20:14:08Z |
 | 8 | [go2_ros2_sdk](https://github.com/abizovnuralem/go2_ros2_sdk) | 1090 | 227 | Python | 25 | Unofficial ROS2 SDK support for Unitree GO2 AIR/PRO/EDU | 2026-07-13T22:06:16Z |
-| 9 | [ros2_control](https://github.com/ros-controls/ros2_control) | 1082 | 520 | C++ | 90 | Generic and simple controls framework for ROS 2 | 2026-12-11T09:47:39Z |
+| 9 | [ros2_control](https://github.com/ros-controls/ros2_control) | 1084 | 520 | C++ | 90 | Generic and simple controls framework for ROS 2 | 2026-12-11T09:47:39Z |
 | 10 | [vscode_ros2_workspace](https://github.com/althack/vscode_ros2_workspace) | 1007 | 189 | Python | 0 | A template for using VSCode as an IDE for ROS2 development. | 2026-11-14T21:31:09Z |
 | 11 | [ros_deep_learning](https://github.com/dusty-nv/ros_deep_learning) | 985 | 262 | C++ | 73 | Deep learning inference nodes for ROS / ROS2 with support for NVIDIA Jetson and TensorRT | 2024-07-13T03:08:46Z |
-| 12 | [livox_ros_driver2](https://github.com/Livox-SDK/livox_ros_driver2) | 927 | 747 | C++ | 158 | Livox device driver under Ros(Compatible with ros and ros2), support Lidar HAP and Mid-360. | 2026-09-21T13:54:24Z |
+| 12 | [livox_ros_driver2](https://github.com/Livox-SDK/livox_ros_driver2) | 928 | 747 | C++ | 158 | Livox device driver under Ros(Compatible with ros and ros2), support Lidar HAP and Mid-360. | 2026-09-21T13:54:24Z |
 | 13 | [unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) | 911 | 266 | C++ | 0 | None | 2026-07-02T12:45:51Z |
 | 14 | [ros2_control_demos](https://github.com/ros-controls/ros2_control_demos) | 881 | 325 | Python | 11 | This repository aims at providing examples to illustrate ros2_control and ros2_controllers  | 2026-12-03T13:11:49Z |
-| 15 | [ros2_controllers](https://github.com/ros-controls/ros2_controllers) | 879 | 562 | C++ | 102 | Generic robotic controllers to accompany ros2_control | 2026-12-06T13:24:34Z |
+| 15 | [ros2_controllers](https://github.com/ros-controls/ros2_controllers) | 880 | 562 | C++ | 102 | Generic robotic controllers to accompany ros2_control | 2026-12-06T13:24:34Z |
 | 16 | [Universal_Robots_ROS2_Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) | 853 | 371 | C++ | 30 | Universal Robots ROS2 driver supporting CB3 and e-Series | 2026-12-08T14:50:53Z |
 | 17 | [book_ros2](https://github.com/fmrico/book_ros2) | 846 | 173 | C++ | 5 | None | 2026-03-26T18:49:25Z |
 | 18 | [FASTLIO2_ROS2](https://github.com/liangheming/FASTLIO2_ROS2) | 806 | 104 | C++ | 6 | ROS2 / FAST_LIO / SAM / PGO / Online Re-Localization / Consistent Map with BA or HBA | 2026-08-10T02:40:25Z |
 | 19 | [ros2bookcode](https://github.com/fishros/ros2bookcode) | 760 | 148 | C++ | 11 | ROS 2 Robotics Development: From Fundamentals to Practice - Companion Code Repository \| 《ROS 2机器人开发：从入门到实践》 书籍配套代码 | 2025-09-17T13:26:56Z |
 | 20 | [rslidar_sdk](https://github.com/RoboSense-LiDAR/rslidar_sdk) | 757 | 367 | C++ | 35 | RoboSense LiDAR SDK for ROS & ROS2 | 2026-07-10T13:33:52Z |
-| 21 | [cyberdog_ros2](https://github.com/MiRoboticsLab/cyberdog_ros2) | 738 | 195 | C++ | 36 | ROS 2 packages for CyberDog | 2023-12-12T07:15:41Z |
+| 21 | [cyberdog_ros2](https://github.com/MiRoboticsLab/cyberdog_ros2) | 739 | 195 | C++ | 36 | ROS 2 packages for CyberDog | 2023-12-12T07:15:41Z |
 | 22 | [docker-ros2-desktop-vnc](https://github.com/Tiryoh/docker-ros2-desktop-vnc) | 730 | 126 | Shell | 8 | 🐳 Dockerfiles to provide HTML5 VNC interface to access Ubuntu Desktop + ROS 2 | 2026-12-08T14:48:51Z |
-| 23 | [lidar_localization_ros2](https://github.com/rsasaki0109/lidar_localization_ros2) | 717 | 156 | Python | 0 | 3D LIDAR Localization using pointcloud map in ROS 2 (Not SLAM) | 2026-12-11T12:12:29Z |
-| 24 | [ros2-depth-anything-v3-trt](https://github.com/ika-rwth-aachen/ros2-depth-anything-v3-trt) | 667 | 86 | C++ | 1 | ROS2 TensorRT Node for Monocular Metric Depth estimation and Point Cloud generation from camera images with Depth Anything V3 | 2026-08-21T16:27:43Z |
+| 23 | [lidar_localization_ros2](https://github.com/rsasaki0109/lidar_localization_ros2) | 717 | 157 | Python | 3 | 3D LIDAR Localization using pointcloud map in ROS 2 (Not SLAM) | 2026-12-12T13:33:12Z |
+| 24 | [ros2-depth-anything-v3-trt](https://github.com/ika-rwth-aachen/ros2-depth-anything-v3-trt) | 668 | 86 | C++ | 1 | ROS2 TensorRT Node for Monocular Metric Depth estimation and Point Cloud generation from camera images with Depth Anything V3 | 2026-08-21T16:27:43Z |
 | 25 | [ros2-for-unity](https://github.com/RobotecAI/ros2-for-unity) | 639 | 87 | C# | 43 | High-performance ROS2 solution for Unity3D | 2026-11-06T14:39:10Z |
 | 26 | [isaac-go2-ros2](https://github.com/Zhefan-Xu/isaac-go2-ros2) | 614 | 87 | Python | 15 | Unitree Go2 simulation platform for testing navigation, decision-making and autonomous tasks. (NVIDIA Isaac/ROS2) | 2025-09-23T20:45:28Z |
-| 27 | [quadruped_ros2_control](https://github.com/legubiao/quadruped_ros2_control) | 589 | 75 | C++ | 17 | ROS2-Control implementations for Quadruped robots, include sim2real | 2026-02-22T08:14:24Z |
+| 27 | [quadruped_ros2_control](https://github.com/legubiao/quadruped_ros2_control) | 590 | 75 | C++ | 17 | ROS2-Control implementations for Quadruped robots, include sim2real | 2026-02-22T08:14:24Z |
 | 28 | [webots_ros2](https://github.com/cyberbotics/webots_ros2) | 555 | 194 | C | 41 | Webots ROS 2 packages | 2026-12-08T16:14:42Z |
 | 29 | [ORB_SLAM3_ROS2](https://github.com/zang09/ORB_SLAM3_ROS2) | 520 | 202 | C++ | 29 | ROS2 wrapping package for orbslam3 library | 2024-07-22T09:18:26Z |
 | 30 | [ROS2_learning](https://github.com/dottantgal/ROS2_learning) | 517 | 62 | Python | 1 | A useful collection of CPP and PYTHON examples to learn ROS2 from zero | 2025-12-11T14:28:45Z |
@@ -45,39 +45,39 @@
 | 38 | [m-explore-ros2](https://github.com/robo-friends/m-explore-ros2) | 433 | 133 | C++ | 10 | Explore_lite port to ROS2 | 2026-06-01T22:03:48Z |
 | 39 | [PX4-ROS2-Gazebo-YOLOv8](https://github.com/monemati/PX4-ROS2-Gazebo-YOLOv8) | 412 | 73 | Python | 9 | Aerial Object Detection using a Drone with PX4 Autopilot and ROS 2. PX4 SITL and Gazebo Garden used for Simulation. YOLOv8 used for Object Detection. | 2026-02-20T06:54:01Z |
 | 40 | [ros2-performance](https://github.com/irobot-ros/ros2-performance) | 407 | 83 | C++ | 3 | Framework to evaluate peformance of ROS 2 | 2026-11-16T20:08:39Z |
-| 41 | [franka_ros2](https://github.com/frankarobotics/franka_ros2) | 404 | 277 | C++ | 4 | ROS 2 integration for Franka research robots | 2026-12-09T08:08:33Z |
+| 41 | [franka_ros2](https://github.com/frankarobotics/franka_ros2) | 405 | 277 | C++ | 4 | ROS 2 integration for Franka research robots | 2026-12-09T08:08:33Z |
 | 42 | [VINS-Fusion-ROS2](https://github.com/zinuok/VINS-Fusion-ROS2) | 388 | 110 | C++ | 9 | ROS2 version of VINS-Fusion | 2026-04-15T02:23:09Z |
 | 43 | [Universal_Robots_ROS2_Description](https://github.com/UniversalRobots/Universal_Robots_ROS2_Description) | 382 | 216 | Python | 5 | ROS2 URDF description for Universal Robots | 2026-12-08T09:36:22Z |
 | 44 | [kalman_filter_localization_ros2](https://github.com/rsasaki0109/kalman_filter_localization_ros2) | 377 | 56 | C++ | 3 | gnss/imu localization using kalman filter | 2026-10-24T06:25:03Z |
-| 45 | [OrbbecSDK_ROS2](https://github.com/orbbec/OrbbecSDK_ROS2) | 373 | 198 | C++ | 21 | OrbbecSDK ROS2 wrapper | 2026-11-21T08:32:16Z |
+| 45 | [OrbbecSDK_ROS2](https://github.com/orbbec/OrbbecSDK_ROS2) | 373 | 197 | C++ | 21 | OrbbecSDK ROS2 wrapper | 2026-11-21T08:32:16Z |
 | 46 | [leap_ros2](https://github.com/czu963889306-dev/leap_ros2) | 358 | 58 | None | 1 | None | 2026-10-29T03:30:01Z |
 | 47 | [ros2ai](https://github.com/fujitatomoya/ros2ai) | 355 | 27 | Python | 1 | ros2ai is a next-generation ROS 2 command line interface extension with LLMs | 2026-11-26T02:20:35Z |
-| 48 | [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) | 351 | 159 | C++ | 36 | BehaviorTree.CPP utilities to work with ROS2 | 2025-11-25T09:22:51Z |
+| 48 | [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) | 352 | 159 | C++ | 36 | BehaviorTree.CPP utilities to work with ROS2 | 2025-11-25T09:22:51Z |
 | 49 | [ethercat_driver_ros2](https://github.com/ICube-Robotics/ethercat_driver_ros2) | 351 | 132 | C++ | 48 | Hardware Interface for EtherCAT module integration with ros2_control | 2026-12-10T08:06:53Z |
-| 50 | [odrive_ros2_control](https://github.com/Factor-Robotics/odrive_ros2_control) | 344 | 101 | C++ | 26 | ODrive driver for ros2_control | 2023-08-28T18:27:00Z |
-| 51 | [zed-ros2-wrapper](https://github.com/stereolabs/zed-ros2-wrapper) | 343 | 365 | C++ | 19 | ROS 2 wrapper for the ZED SDK | 2026-12-09T09:06:19Z |
+| 50 | [odrive_ros2_control](https://github.com/Factor-Robotics/odrive_ros2_control) | 345 | 101 | C++ | 26 | ODrive driver for ros2_control | 2023-08-28T18:27:00Z |
+| 51 | [zed-ros2-wrapper](https://github.com/stereolabs/zed-ros2-wrapper) | 343 | 365 | C++ | 20 | ROS 2 wrapper for the ZED SDK | 2026-12-09T09:06:19Z |
 | 52 | [ROS2_Learning](https://github.com/muziing/ROS2_Learning) | 339 | 47 | C++ | 1 | ROS2学习笔记代码 赵虚左课程 | 2023-02-12T16:07:03Z |
-| 53 | [UnitySensors](https://github.com/Field-Robotics-Japan/UnitySensors) | 335 | 57 | C# | 27 | ROS/ROS2 enabled Sensor models (Assets) on Unity | 2026-05-05T06:03:19Z |
+| 53 | [UnitySensors](https://github.com/Field-Robotics-Japan/UnitySensors) | 335 | 58 | C# | 27 | ROS/ROS2 enabled Sensor models (Assets) on Unity | 2026-05-05T06:03:19Z |
 | 54 | [ros2_RobotSimulation](https://github.com/IFRA-Cranfield-user/ros2_RobotSimulation) | 329 | 76 | Python | 15 | ROS2.0 Foxy and Humble repositories which provide ready-to-use ROS2.0 Gazebo + MoveIt!2 simulation packages for different Industrial and Collaborative Robots. | 2024-08-07T11:25:21Z |
 | 55 | [vo-survey](https://github.com/klintan/vo-survey) | 318 | 20 | None | 0 | Visual Odometry and SLAM survey for ROS and ROS2 | 2023-07-17T17:53:34Z |
 | 56 | [zenoh-plugin-ros2dds](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds) | 314 | 71 | Rust | 49 | A Zenoh plug-in for ROS2 with a DDS RMW. See https://discourse.ros.org/t/ros-2-alternative-middleware-report/ for the advantages of using this plugin over other DDS RMW implementations. | 2026-12-11T00:20:55Z |
 | 57 | [spot_ros2](https://github.com/rai-opensource/spot_ros2) | 299 | 118 | C++ | 5 | ROS 2 driver package for Boston Dynamics' Spot | 2026-10-14T18:58:41Z |
 | 58 | [unitree-go2-ros2](https://github.com/anujjain-dev/unitree-go2-ros2) | 299 | 92 | C++ | 11 | Developing robot description model for Unitree Go2 robot configured with Champ Legged Robots Research Repository | 2024-12-06T13:55:15Z |
 | 59 | [ros2_canopen](https://github.com/ros-industrial/ros2_canopen) | 296 | 139 | C++ | 94 | CANopen driver framework for ROS2 | 2026-11-27T09:32:12Z |
-| 60 | [ros2_medkit](https://github.com/selfpatch/ros2_medkit) | 293 | 50 | C++ | 79 | ros2_medkit - diagnostics gateway for ROS 2 robots. Faults, live data, operations, scripts, locking, triggers, and OTA updates via REST API. No SSH, no custom tooling. | 2026-12-11T12:41:34Z |
+| 60 | [ros2_medkit](https://github.com/selfpatch/ros2_medkit) | 294 | 50 | C++ | 76 | ros2_medkit - diagnostics gateway for ROS 2 robots. Faults, live data, operations, scripts, locking, triggers, and OTA updates via REST API. No SSH, no custom tooling. | 2026-12-12T12:19:27Z |
 | 61 | [ros_arm_tutorials](https://github.com/jiuyewxy/ros_arm_tutorials) | 291 | 29 | C++ | 1 | 《ROS机械臂开发与实践》教学源码，涵盖ROS基础、ROS进阶、机械臂Moveit!、视觉抓取等内容。示例均提供Python与C++实现，适配Kinetic、Melodic、Noetic、ROS2 Humble版本. | 2025-04-27T03:00:43Z |
 | 62 | [ros2_calib](https://github.com/ika-rwth-aachen/ros2_calib) | 290 | 33 | Python | 3 | Make your calibration dreams come true. ros2_calib is a Multi-Sensor Calibration Tool using ROS2 mcap recordings with direct URDF export. | 2026-05-06T12:03:02Z |
-| 63 | [xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | 289 | 212 | Python | 80 | ROS2 developer packages for robotic products from UFACTORY | 2026-12-04T10:33:46Z |
+| 63 | [xarm_ros2](https://github.com/xArm-Developer/xarm_ros2) | 289 | 213 | Python | 80 | ROS2 developer packages for robotic products from UFACTORY | 2026-12-04T10:33:46Z |
 | 64 | [ROS2-Ultimate-guide-for-Custom-Robotic-Arms-and-Panda-7-DOF](https://github.com/noshluk2/ROS2-Ultimate-guide-for-Custom-Robotic-Arms-and-Panda-7-DOF) | 285 | 50 | Jupyter Notebook | 1 | ROS2 based custom robotic arm with ros2_control | 2024-05-31T17:21:47Z |
 | 65 | [mujoco_ros2_control](https://github.com/ros-controls/mujoco_ros2_control) | 284 | 96 | C++ | 20 | ROS2 control package for Mujoco simulation physics simulator, including plugins for various sensors, RGB-D cameras, and lidar. | 2026-12-10T17:03:06Z |
 | 66 | [lbr_fri_ros2_stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) | 280 | 112 | C++ | 58 | ROS 2 integration for KUKA LBR IIWA 7/14 and Med 7/14 | 2026-11-10T21:31:21Z |
 | 67 | [ros2srrc](https://github.com/IFRA-Cranfield/ros2srrc) | 279 | 39 | Python | 1 | This repository provides ready-to-use ROS2 (Humble) packages to execute simple programs and sequences and control different Industrial and Collaborative Robots using ROS 2. | 2026-11-11T10:49:39Z |
-| 68 | [ros2_tracing](https://github.com/ros2/ros2_tracing) | 277 | 76 | Python | 17 | Tracing tools for ROS 2. | 2026-12-08T12:26:23Z |
-| 69 | [ros2cli](https://github.com/ros2/ros2cli) | 275 | 251 | Python | 72 | ROS 2 command line interface tools | 2026-12-11T11:39:58Z |
+| 68 | [ros2_tracing](https://github.com/ros2/ros2_tracing) | 277 | 76 | Python | 17 | Tracing tools for ROS 2. | 2026-12-11T16:16:46Z |
+| 69 | [ros2cli](https://github.com/ros2/ros2cli) | 275 | 251 | Python | 57 | ROS 2 command line interface tools | 2026-12-11T21:52:25Z |
 | 70 | [point_lio_ros2](https://github.com/dfloreaa/point_lio_ros2) | 272 | 81 | C++ | 12 | Implementation of the PointLIO algorithm on ROS2, compatible with most common LiDAR models | 2025-08-14T17:46:44Z |
 | 71 | [ros2_moveit2_ur5e_grasp](https://github.com/Nackustb/ros2_moveit2_ur5e_grasp) | 267 | 35 | Python | 3 | 基于 ROS2 与 MoveIt2 框架，集成深度相机感知与OctoMap建图，实现 UR5e机械臂在动态环境中的自主避障与智能抓取。 适用于机器人动态操作、智能制造、人机协作等应用场景。  🚀 深度感知 \| 🧠 智能抓取 \| 🛡️ 动态避障 | 2026-05-18T10:15:17Z |
-| 72 | [ros2_orb_slam3](https://github.com/Mechazo11/ros2_orb_slam3) | 265 | 82 | C++ | 0 | A ROS2 Humble package that natively implementing ORB-SLAM3 V1.0 VSLAM framework | 2025-11-21T13:39:17Z |
-| 73 | [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) | 265 | 23 | Python | 1 | Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI. | 2026-12-10T05:40:46Z |
+| 72 | [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) | 266 | 23 | Python | 1 | Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI. | 2026-12-10T05:40:46Z |
+| 73 | [ros2_orb_slam3](https://github.com/Mechazo11/ros2_orb_slam3) | 265 | 82 | C++ | 0 | A ROS2 Humble package that natively implementing ORB-SLAM3 V1.0 VSLAM framework | 2025-11-21T13:39:17Z |
 | 74 | [gz_ros2_control](https://github.com/ros-controls/gz_ros2_control) | 262 | 165 | C++ | 23 | Connect the latest version of Gazebo with ros2_control. | 2026-12-02T09:16:26Z |
 | 75 | [robovision_ros2](https://github.com/ARTenshi/robovision_ros2) | 257 | 54 | C++ | 0 | RoboVision ROS2 | 2025-01-27T03:52:12Z |
 | 76 | [DRL-Robot-Navigation-ROS2](https://github.com/reiniscimurs/DRL-Robot-Navigation-ROS2) | 257 | 23 | Python | 8 | Deep Reinforcement Learning for mobile robot navigation in ROS2 Gazebo simulator. Using DRL (SAC, TD3) neural networks, a robot learns to navigate to a random goal point in a simulated environment while avoiding obstacles. | 2025-01-30T07:27:55Z |
@@ -90,8 +90,8 @@
 | 83 | [ros2-web-bridge](https://github.com/RobotWebTools/ros2-web-bridge) | 246 | 71 | JavaScript | 37 | Bridging your browser to the ROS 2.0 | 2022-01-12T16:04:07Z |
 | 84 | [ROS2-Path-Planning-and-Maze-Solving](https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving) | 246 | 135 | Python | 3 | Developing a maze solving robot in ROS2 that leverages information from a drone or Satellite's camera using OpenCV algorithms to find its path to the goal and solve the maze. :) | 2024-03-22T12:54:03Z |
 | 85 | [icra2023_ros2_gz_tutorial](https://github.com/osrf/icra2023_ros2_gz_tutorial) | 246 | 31 | Dockerfile | 4 | ICRA 2023 tutorial on ROS 2 and the new Gazebo (MT28, ICC Capital Suite 14) | 2024-10-09T14:35:14Z |
-| 86 | [BEVFusion-ROS-TensorRT](https://github.com/linClubs/BEVFusion-ROS-TensorRT) | 243 | 50 | Python | 25 | BEVFusion-ROS-TensorRT-CPP real time inference including ros1 & ros2. | 2025-01-15T07:29:45Z |
-| 87 | [ROS2_Tuition](https://github.com/Rechardluxry/ROS2_Tuition) | 241 | 41 | HTML | 0 | ROS2_Tuition赵虚左 | 2026-04-12T01:51:04Z |
+| 86 | [BEVFusion-ROS-TensorRT](https://github.com/linClubs/BEVFusion-ROS-TensorRT) | 244 | 50 | Python | 25 | BEVFusion-ROS-TensorRT-CPP real time inference including ros1 & ros2. | 2025-01-15T07:29:45Z |
+| 87 | [ROS2_Tuition](https://github.com/Rechardluxry/ROS2_Tuition) | 242 | 41 | HTML | 0 | ROS2_Tuition赵虚左 | 2026-04-12T01:51:04Z |
 | 88 | [ros_k8s](https://github.com/fujitatomoya/ros_k8s) | 241 | 33 | HTML | 0 | Kuberenetes / ROS&ROS2 Cluster Samples | 2026-11-22T00:08:19Z |
 | 89 | [sllidar_ros2](https://github.com/Slamtec/sllidar_ros2) | 233 | 187 | C++ | 29 | None | 2024-07-12T04:41:37Z |
 | 90 | [ros2_grasp_library](https://github.com/intel/ros2_grasp_library) | 232 | 52 | C++ | 18 | None | 2024-04-08T16:08:46Z |
