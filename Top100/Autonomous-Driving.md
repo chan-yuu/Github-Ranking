@@ -5,35 +5,35 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31165 | 7480 | Python | 24 | Python sample codes and textbook for robotics algorithms. | 2026-12-21T20:02:15Z |
-| 2 | [apollo](https://github.com/ApolloAuto/apollo) | 26952 | 9961 | C++ | 939 | An open autonomous driving platform | 2026-12-11T06:33:00Z |
-| 3 | [carla](https://github.com/carla-simulator/carla) | 14878 | 4775 | C++ | 664 | Open-source simulator for autonomous driving research. | 2026-12-21T19:53:26Z |
-| 4 | [autoware](https://github.com/autowarefoundation/autoware) | 12333 | 3757 | Dockerfile | 74 | Autoware - the world's leading open-source software project for autonomous driving | 2026-12-22T04:46:12Z |
-| 5 | [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg) | 9424 | 1698 | Python | 31 | Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range of practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting, 3D Segmentation, etc. | 2026-02-05T16:49:17Z |
-| 6 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | 5793 | 1474 | Python | 1 | OpenPCDet Toolbox for LiDAR-based 3D Object Detection. | 2025-10-08T10:56:40Z |
+| 1 | [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31172 | 7482 | Python | 26 | Python sample codes and textbook for robotics algorithms. | 2026-12-21T20:02:15Z |
+| 2 | [apollo](https://github.com/ApolloAuto/apollo) | 26953 | 9960 | C++ | 939 | An open autonomous driving platform | 2026-12-11T06:33:00Z |
+| 3 | [carla](https://github.com/carla-simulator/carla) | 14882 | 4776 | C++ | 665 | Open-source simulator for autonomous driving research. | 2026-12-23T01:50:19Z |
+| 4 | [autoware](https://github.com/autowarefoundation/autoware) | 12338 | 3756 | Dockerfile | 75 | Autoware - the world's leading open-source software project for autonomous driving | 2026-12-22T11:37:33Z |
+| 5 | [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg) | 9425 | 1697 | Python | 31 | Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range of practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting, 3D Segmentation, etc. | 2026-02-05T16:49:17Z |
+| 6 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | 5794 | 1474 | Python | 1 | OpenPCDet Toolbox for LiDAR-based 3D Object Detection. | 2025-10-08T10:56:40Z |
 | 7 | [UniAD](https://github.com/OpenDriveLab/UniAD) | 4852 | 564 | Python | 124 | [CVPR 2023 Best Paper Award] Planning-oriented Autonomous Driving | 2025-10-29T03:13:35Z |
 | 8 | [BEVFormer](https://github.com/fundamentalvision/BEVFormer) | 4670 | 754 | Python | 175 | [ECCV 2022] This is the official implementation of BEVFormer, a camera-only framework for autonomous driving perception, e.g., 3D object detection and semantic map segmentation. | 2024-08-15T05:08:16Z |
-| 9 | [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) | 3952 | 557 | None | 3 | Tooling for professional robotic development in C++ and Python with a touch of ROS, autonomous driving and aerospace. | 2023-11-20T07:13:29Z |
+| 9 | [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) | 3954 | 557 | None | 3 | Tooling for professional robotic development in C++ and Python with a touch of ROS, autonomous driving and aerospace. | 2023-11-20T07:13:29Z |
 | 10 | [End-to-end-Autonomous-Driving](https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving) | 3741 | 340 | None | 0 | [IEEE T-PAMI 2024] All you need for End-to-end Autonomous Driving | 2025-07-02T05:27:46Z |
-| 11 | [waymo-open-dataset](https://github.com/waymo-research/waymo-open-dataset) | 3449 | 700 | Python | 188 | Waymo Open Dataset | 2026-01-08T22:00:08Z |
-| 12 | [HighwayEnv](https://github.com/Farama-Foundation/HighwayEnv) | 3359 | 913 | Python | 29 | A collection of environments for autonomous driving and tactical decision-making tasks | 2026-12-21T09:20:22Z |
+| 11 | [waymo-open-dataset](https://github.com/waymo-research/waymo-open-dataset) | 3450 | 700 | Python | 188 | Waymo Open Dataset | 2026-01-08T22:00:08Z |
+| 12 | [HighwayEnv](https://github.com/Farama-Foundation/HighwayEnv) | 3359 | 913 | Python | 29 | A collection of environments for autonomous driving and tactical decision-making tasks | 2026-12-22T18:30:46Z |
 | 13 | [SensorsCalibration](https://github.com/PJLab-ADG/SensorsCalibration) | 3273 | 709 | C++ | 145 | OpenCalib: A Multi-sensor Calibration Toolbox for Autonomous Driving | 2024-06-17T09:06:58Z |
 | 14 | [3D-PointCloud](https://github.com/zhulf0804/3D-PointCloud) | 2952 | 327 | Python | 4 | Papers and Datasets  about Point Cloud. | 2024-08-30T09:40:10Z |
-| 15 | [slam_in_autonomous_driving](https://github.com/gaoxiang12/slam_in_autonomous_driving) | 2631 | 592 | C++ | 99 | 《自动驾驶中的SLAM技术》对应开源代码 | 2025-11-13T06:14:24Z |
-| 16 | [dig-into-apollo](https://github.com/daohu527/dig-into-apollo) | 2454 | 713 | None | 12 | Apollo notes (Apollo学习笔记) - Apollo learning notes for beginners.  | 2026-02-03T02:53:34Z |
+| 15 | [slam_in_autonomous_driving](https://github.com/gaoxiang12/slam_in_autonomous_driving) | 2630 | 592 | C++ | 99 | 《自动驾驶中的SLAM技术》对应开源代码 | 2025-11-13T06:14:24Z |
+| 16 | [dig-into-apollo](https://github.com/daohu527/dig-into-apollo) | 2455 | 713 | None | 12 | Apollo notes (Apollo学习笔记) - Apollo learning notes for beginners.  | 2026-02-03T02:53:34Z |
 | 17 | [AutonomousDrivingCookbook](https://github.com/microsoft/AutonomousDrivingCookbook) | 2442 | 565 | Jupyter Notebook | 36 | Scenarios, tutorials and demos for Autonomous Driving | 2025-08-25T19:22:56Z |
 | 18 | [awesome-autonomous-vehicles](https://github.com/manfreddiaz/awesome-autonomous-vehicles) | 2398 | 596 | None | 1 | Curated List of Self-Driving Cars and Autonomous Vehicles Resources | 2024-03-15T17:19:11Z |
-| 19 | [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) | 2319 | 99 | None | 1 | Collect some World Models for Autonomous Driving (and Robotic, etc.) papers.  | 2026-12-18T05:39:04Z |
-| 20 | [YOLOP](https://github.com/hustvl/YOLOP) | 2255 | 458 | Python | 149 | You Only Look Once for Panopitic Driving Perception.（MIR2022） | 2023-10-20T16:50:37Z |
-| 21 | [mrpt](https://github.com/MRPT/mrpt) | 2187 | 665 | C++ | 20 | :zap: The Mobile Robot Programming Toolkit (MRPT) | 2026-12-22T04:10:44Z |
+| 19 | [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) | 2319 | 100 | None | 1 | Collect some World Models for Autonomous Driving (and Robotic, etc.) papers.  | 2026-12-23T02:51:07Z |
+| 20 | [YOLOP](https://github.com/hustvl/YOLOP) | 2254 | 458 | Python | 149 | You Only Look Once for Panopitic Driving Perception.（MIR2022） | 2023-10-20T16:50:37Z |
+| 21 | [mrpt](https://github.com/MRPT/mrpt) | 2188 | 665 | C++ | 19 | :zap: The Mobile Robot Programming Toolkit (MRPT) | 2026-12-22T17:34:47Z |
 | 22 | [GAAS](https://github.com/generalized-intelligence/GAAS) | 2104 | 462 | C++ | 9 | GAAS is an open-source program designed for fully autonomous VTOL(a.k.a flying cars) and drones. GAAS stands for Generalized Autonomy Aviation System.  | 2022-09-17T03:56:21Z |
-| 23 | [alpamayo](https://github.com/NVlabs/alpamayo) | 2098 | 351 | Python | 26 | NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning. | 2026-09-09T23:38:54Z |
-| 24 | [Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models) | 2077 | 91 | Python | 2 | A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites. | 2026-12-16T17:01:43Z |
+| 23 | [alpamayo](https://github.com/NVlabs/alpamayo) | 2099 | 351 | Python | 26 | NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning. | 2026-09-09T23:38:54Z |
+| 24 | [Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models) | 2077 | 92 | Python | 2 | A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites. | 2026-12-16T17:01:43Z |
 | 25 | [Ultra-Fast-Lane-Detection](https://github.com/cfzd/Ultra-Fast-Lane-Detection) | 2074 | 522 | Python | 96 | Ultra Fast Structure-aware Deep Lane Detection (ECCV 2020) | 2022-12-14T06:50:09Z |
-| 26 | [AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1993 | 404 | Python | 91 | Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter. | 2026-12-22T02:05:11Z |
+| 26 | [AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 1994 | 403 | Python | 92 | Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter. | 2026-12-23T04:47:39Z |
 | 27 | [Awesome-LLM4AD](https://github.com/Thinklab-SJTU/Awesome-LLM4AD) | 1911 | 113 | None | 2 | A curated list of awesome LLM/VLM/VLA/World Model for Autonomous Driving(LLM4AD) resources (continually updated) | 2026-12-18T10:05:52Z |
 | 28 | [awesome-radar-perception](https://github.com/ZHOUYI1023/awesome-radar-perception) | 1902 | 347 | None | 3 |  A curated list of radar datasets, detection, tracking and fusion | 2025-04-05T08:00:29Z |
-| 29 | [autoware_universe](https://github.com/autowarefoundation/autoware_universe) | 1848 | 997 | C++ | 237 | None | 2026-12-22T05:40:23Z |
+| 29 | [autoware_universe](https://github.com/autowarefoundation/autoware_universe) | 1849 | 997 | C++ | 238 | None | 2026-12-23T04:53:03Z |
 | 30 | [Awesome-Interaction-Aware-Trajectory-Prediction](https://github.com/jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction) | 1698 | 307 | TeX | 1 | A selection of state-of-the-art research materials on trajectory prediction | 2026-08-24T20:28:47Z |
 | 31 | [transfuser](https://github.com/autonomousvision/transfuser) | 1621 | 247 | Python | 0 | [PAMI'23] TransFuser: Imitation with Transformer-Based Sensor Fusion for Autonomous Driving; [CVPR'21] Multi-Modal Fusion Transformer for End-to-End Autonomous Driving | 2026-09-21T11:37:37Z |
 | 32 | [MapTR](https://github.com/hustvl/MapTR) | 1579 | 255 | Python | 132 | [ICLR'23 Spotlight & ECCV'24 & IJCV'24] MapTR: Structured Modeling and Learning for Online Vectorized HD Map Construction | 2025-03-03T03:06:32Z |
@@ -41,37 +41,37 @@
 | 34 | [DiffusionDrive](https://github.com/hustvl/DiffusionDrive) | 1559 | 159 | Python | 29 | [CVPR 2025 Highlight] Truncated Diffusion Model for Real-Time End-to-End Autonomous Driving | 2025-12-08T08:31:06Z |
 | 35 | [PointCNN](https://github.com/yangyanli/PointCNN) | 1437 | 356 | Python | 60 | PointCNN: Convolution On X-Transformed Points (NeurIPS 2018) | 2026-03-12T12:31:09Z |
 | 36 | [VAD](https://github.com/hustvl/VAD) | 1405 | 174 | Python | 77 | [ICCV 2023 & ICLR 2026] VAD: Vectorized Scene Representation for Efficient Autonomous Driving | 2026-01-31T08:13:44Z |
-| 37 | [awesome-lidar](https://github.com/szenergy/awesome-lidar) | 1394 | 151 | None | 0 | 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators. | 2026-12-21T10:52:05Z |
+| 37 | [awesome-lidar](https://github.com/szenergy/awesome-lidar) | 1394 | 152 | None | 0 | 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators. | 2026-12-21T10:52:05Z |
 | 38 | [Birds-eye-view-Perception](https://github.com/OpenDriveLab/Birds-eye-view-Perception) | 1391 | 123 | Python | 4 | [IEEE T-PAMI 2023] Awesome BEV perception research and cookbook for all level audience in autonomous diriving | 2025-07-21T02:34:06Z |
 | 39 | [TPVFormer](https://github.com/wzzheng/TPVFormer) | 1369 | 129 | Python | 47 | [CVPR 2023] An academic alternative to Tesla's occupancy network for autonomous driving. | 2024-09-07T04:25:37Z |
 | 40 | [DriveLM](https://github.com/OpenDriveLab/DriveLM) | 1358 | 91 | HTML | 46 | [ECCV 2024 Oral] DriveLM: Driving with Graph Visual Question Answering | 2025-07-02T05:29:49Z |
-| 41 | [alpasim](https://github.com/NVlabs/alpasim) | 1352 | 180 | Python | 7 | AlpaSim is an open-source autonomous vehicle simulation platform designed for development and testing of end-to-end AV policies | 2026-12-15T10:52:07Z |
-| 42 | [ir-sim](https://github.com/hanruihua/ir-sim) | 1255 | 155 | Python | 0 | [ICLR 2027] IR-SIM: A Lightweight Declarative Simulator for Navigation Learning and Benchmarking | 2026-12-22T03:56:27Z |
+| 41 | [alpasim](https://github.com/NVlabs/alpasim) | 1353 | 180 | Python | 7 | AlpaSim is an open-source autonomous vehicle simulation platform designed for development and testing of end-to-end AV policies | 2026-12-15T10:52:07Z |
+| 42 | [ir-sim](https://github.com/hanruihua/ir-sim) | 1257 | 155 | Python | 0 | [ICLR 2027] IR-SIM: A Lightweight Declarative Simulator for Navigation Learning and Benchmarking | 2026-12-22T03:56:27Z |
 | 43 | [VoxFormer](https://github.com/NVlabs/VoxFormer) | 1216 | 102 | Python | 38 | Official PyTorch implementation of VoxFormer [CVPR 2023 Highlight] | 2023-12-07T22:46:17Z |
 | 44 | [SUSTechPOINTS](https://github.com/naurril/SUSTechPOINTS) | 1189 | 259 | JavaScript | 109 | 3D Point Cloud Annotation Platform for Autonomous Driving | 2026-06-13T01:00:53Z |
 | 45 | [OpenCDA](https://github.com/ucla-mobility/OpenCDA) | 1175 | 222 | Python | 22 | A generalized framework for prototyping full-stack cooperative driving automation applications under CARLA+SUMO. | 2026-08-18T19:00:03Z |
-| 46 | [CarlaAir](https://github.com/louiszengCN/CarlaAir) | 1172 | 96 | C++ | 43 | CarlaAir: Fly Drones Inside a CARLA World!! A Unified Infrastructure for Air-Ground Embodied Intelligence | 2026-08-14T06:28:16Z |
-| 47 | [navsim](https://github.com/autonomousvision/navsim) | 1167 | 143 | Python | 44 | [CoRL '25] Pseudo-Simulation for Autonomous Driving; [NeurIPS '24] NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking | 2025-10-27T21:19:43Z |
+| 46 | [CarlaAir](https://github.com/louiszengCN/CarlaAir) | 1174 | 96 | C++ | 43 | CarlaAir: Fly Drones Inside a CARLA World!! A Unified Infrastructure for Air-Ground Embodied Intelligence | 2026-08-14T06:28:16Z |
+| 47 | [navsim](https://github.com/autonomousvision/navsim) | 1169 | 143 | Python | 44 | [CoRL '25] Pseudo-Simulation for Autonomous Driving; [NeurIPS '24] NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking | 2025-10-27T21:19:43Z |
 | 48 | [Awesome-Autonomous-Driving](https://github.com/autodriving-heart/Awesome-Autonomous-Driving) | 1162 | 105 | None | 0 | awesome-autonomous-driving | 2024-08-19T09:32:08Z |
-| 49 | [SMARTS](https://github.com/huawei-noah/SMARTS) | 1136 | 218 | Python | 214 | Scalable Multi-Agent RL Training School for Autonomous Driving | 2025-01-31T23:17:16Z |
+| 49 | [SMARTS](https://github.com/huawei-noah/SMARTS) | 1137 | 218 | Python | 214 | Scalable Multi-Agent RL Training School for Autonomous Driving | 2025-01-31T23:17:16Z |
 | 50 | [waymax](https://github.com/waymo-research/waymax) | 1127 | 137 | Python | 17 | A JAX-based simulator for autonomous driving research. | 2025-10-23T04:29:20Z |
-| 51 | [SurroundOcc](https://github.com/weiyithu/SurroundOcc) | 1098 | 136 | Python | 99 | [ICCV 2023] SurroundOcc: Multi-camera 3D Occupancy Prediction for Autonomous Driving | 2025-06-20T12:47:59Z |
+| 51 | [SurroundOcc](https://github.com/weiyithu/SurroundOcc) | 1099 | 136 | Python | 99 | [ICCV 2023] SurroundOcc: Multi-camera 3D Occupancy Prediction for Autonomous Driving | 2025-06-20T12:47:59Z |
 | 52 | [Diffusion-Planner](https://github.com/ZhengYinan-AIR/Diffusion-Planner) | 1090 | 185 | Python | 43 | [ICLR 2025 Oral] The official implementation of "Diffusion-Based Planning for Autonomous Driving with Flexible Guidance" | 2026-03-10T08:41:05Z |
-| 53 | [ecal](https://github.com/eclipse-ecal/ecal) | 1065 | 225 | C++ | 73 | 📦 eCAL - enhanced Communication Abstraction Layer. A high performance publish-subscribe, client-server cross-plattform middleware.  | 2026-12-22T04:09:16Z |
+| 53 | [ecal](https://github.com/eclipse-ecal/ecal) | 1065 | 225 | C++ | 73 | 📦 eCAL - enhanced Communication Abstraction Layer. A high performance publish-subscribe, client-server cross-plattform middleware.  | 2026-12-22T11:47:57Z |
 | 54 | [nuplan-devkit](https://github.com/motional/nuplan-devkit) | 1059 | 227 | Python | 100 | The devkit of the nuPlan dataset. | 2025-08-27T05:24:55Z |
-| 55 | [awesome-3d-4d-world-models](https://github.com/worldbench/awesome-3d-4d-world-models) | 1039 | 68 | HTML | 0 | [TPAMI 2026] 3D and 4D World Modeling: A Survey | 2026-12-22T01:40:45Z |
+| 55 | [awesome-3d-4d-world-models](https://github.com/worldbench/awesome-3d-4d-world-models) | 1039 | 69 | HTML | 0 | [TPAMI 2026] 3D and 4D World Modeling: A Survey | 2026-12-22T01:40:45Z |
 | 56 | [SparseDrive](https://github.com/swc-17/SparseDrive) | 1038 | 152 | Python | 37 | SparseDrive: End-to-End Autonomous Driving via Sparse Scene Representation | 2026-09-16T04:01:11Z |
 | 57 | [lidar-bonnetal](https://github.com/PRBonn/lidar-bonnetal) | 1037 | 215 | Python | 0 | Semantic and Instance Segmentation of LiDAR point clouds for autonomous driving | 2024-08-05T16:44:00Z |
 | 58 | [pseudo_lidar](https://github.com/mileyan/pseudo_lidar) | 1008 | 215 | Jupyter Notebook | 30 | (CVPR 2019) Pseudo-LiDAR from Visual Depth Estimation: Bridging the Gap in 3D Object Detection for Autonomous Driving | 2020-07-02T16:17:23Z |
 | 59 | [avod](https://github.com/kujason/avod) | 960 | 347 | Python | 36 | Code for 3D object detection for autonomous driving | 2026-02-05T16:48:06Z |
 | 60 | [OpenEMMA](https://github.com/taco-group/OpenEMMA) | 958 | 127 | Python | 26 | OpenEMMA, a permissively licensed open source "reproduction" of Waymo’s EMMA model. | 2025-05-13T06:26:21Z |
 | 61 | [Ultra-Fusion](https://github.com/sjtuyinjie/Ultra-Fusion) | 947 | 76 | Shell | 5 | Ultra-Fusion: A Resilient Tightly-Coupled Multi-Sensor Fusion SLAM Framework under Sensor Degradation and Spatiotemporal Perturbation | 2026-11-27T10:31:43Z |
-| 62 | [vision_pilot](https://github.com/autowarefoundation/vision_pilot) | 945 | 200 | C++ | 10 | Free and fully open-source L2 ADAS stack powered by End-to-End AI technology | 2026-12-18T17:20:57Z |
+| 62 | [vision_pilot](https://github.com/autowarefoundation/vision_pilot) | 946 | 200 | C++ | 10 | Free and fully open-source L2 ADAS stack powered by End-to-End AI technology | 2026-12-18T17:20:57Z |
 | 63 | [Vista](https://github.com/OpenDriveLab/Vista) | 924 | 63 | Python | 22 | [NeurIPS 2024] A Generalizable World Model for Autonomous Driving | 2025-07-02T05:27:25Z |
 | 64 | [KittiSeg](https://github.com/MarvinTeichmann/KittiSeg) | 918 | 395 | Python | 96 | A Kitti Road Segmentation model implemented in tensorflow. | 2018-03-02T08:22:51Z |
 | 65 | [SST](https://github.com/tusen-ai/SST) | 894 | 107 | Python | 40 | Code for a series of work in LiDAR perception, including SST (CVPR 22), FSD (NeurIPS 22), FSD++ (TPAMI 23), FSDv2, and  CTRL (ICCV 23, oral). | 2024-12-22T08:39:55Z |
-| 66 | [VoxelNeXt](https://github.com/JIA-Lab-research/VoxelNeXt) | 886 | 82 | Python | 41 | Long Range 3D Perception - VoxelNeXt (CVPR 2023) | 2023-06-03T07:08:08Z |
-| 67 | [hutb](https://github.com/OpenHUTB/hutb) | 859 | 465 | C++ | 235 | 人机模拟器（Human-vehicle Simulator） | 2026-12-22T02:17:46Z |
+| 66 | [VoxelNeXt](https://github.com/JIA-Lab-research/VoxelNeXt) | 887 | 82 | Python | 41 | Long Range 3D Perception - VoxelNeXt (CVPR 2023) | 2023-06-03T07:08:08Z |
+| 67 | [hutb](https://github.com/OpenHUTB/hutb) | 866 | 465 | C++ | 237 | 人机模拟器（Human-vehicle Simulator） | 2026-12-22T02:17:46Z |
 | 68 | [Autopilot-Notes](https://github.com/gotonote/Autopilot-Notes) | 857 | 144 | None | 0 | 自动驾驶笔记，以解析各模块知识点、整合行业优秀解决方案进行阐述，以帮助自己及有需要的读者；包含深度学习、deeplearning、无人驾驶、BEV、Transformer、ADAS、CVPR、特斯拉AI DAY、大模型、chatgpt等内容. | 2026-12-20T06:00:06Z |
 | 69 | [OpenDriveVLA](https://github.com/DriveVLA/OpenDriveVLA) | 847 | 85 | Python | 17 | [AAAI 2026] OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model | 2026-02-16T08:36:33Z |
 | 70 | [OpenCOOD](https://github.com/DerrickXuNu/OpenCOOD) | 845 | 137 | Python | 34 | [ICRA 2022] An opensource framework for cooperative detection. Official implementation for OPV2V. | 2024-08-17T05:45:28Z |
@@ -91,7 +91,7 @@
 | 84 | [AWSIM](https://github.com/autowarefoundation/AWSIM) | 773 | 162 | C# | 23 | Open sourced digital twin simulator for Autoware | 2026-12-08T10:56:03Z |
 | 85 | [Lidar_For_AD_references](https://github.com/beedotkiran/Lidar_For_AD_references) | 771 | 217 | None | 0 | A list of references on lidar point cloud processing for autonomous driving | 2022-04-17T20:15:02Z |
 | 86 | [HiVT](https://github.com/ZikangZhou/HiVT) | 755 | 128 | Python | 19 | [CVPR 2022] HiVT: Hierarchical Vector Transformer for Multi-Agent Motion Prediction | 2023-10-01T09:53:13Z |
-| 87 | [awesome-self-driving-car](https://github.com/daohu527/awesome-self-driving-car) | 749 | 182 | None | 0 | An awesome list of self-driving cars | 2026-12-06T08:24:28Z |
+| 87 | [awesome-self-driving-car](https://github.com/daohu527/awesome-self-driving-car) | 749 | 183 | None | 0 | An awesome list of self-driving cars | 2026-12-06T08:24:28Z |
 | 88 | [ChosunTruck](https://github.com/bethesirius/ChosunTruck) | 744 | 95 | Python | 9 | Euro Truck Simulator 2 autonomous driving solution | 2018-06-13T21:47:53Z |
 | 89 | [apollo-platform](https://github.com/ApolloAuto/apollo-platform) | 744 | 386 | C++ | 27 | Collections of Apollo Platform Software | 2019-07-03T08:15:31Z |
 | 90 | [MagicDrive-V2](https://github.com/flymin/MagicDrive-V2) | 724 | 27 | Python | 22 | [ICCV 2025] Official implementation of the paper “MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control” | 2025-06-26T01:36:37Z |
